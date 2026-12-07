@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "AgencyDesk Skills — Funeral Home Back Office (free sample)",
+      "description": "Clerical funeral home skill comparing an itemized Statement of Funeral Goods and Services Selected to the General Price List, from AgencyDesk Skills by L&M Consulting. Drafts only; requires qualified review.",
+      "skills": [
+        "statement-of-goods-services-check"
+      ]
+    }
+  ]
+}
