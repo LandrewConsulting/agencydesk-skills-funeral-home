@@ -111,6 +111,8 @@ This repository is licensed under the [MIT License](./LICENSE). Skills are provi
 | Title & Escrow | Closing Disclosure Settlement Comparison | [agencydesk-skills-title-escrow](https://github.com/LandrewConsulting/agencydesk-skills-title-escrow) | [skills.sh listing](https://skills.sh/LandrewConsulting/agencydesk-skills-title-escrow) |
 | Freight Brokerage | Carrier Invoice POD Match | [agencydesk-skills-freight-brokerage](https://github.com/LandrewConsulting/agencydesk-skills-freight-brokerage) | [skills.sh listing](https://skills.sh/LandrewConsulting/agencydesk-skills-freight-brokerage) |
 | Funeral Home Back Office | Statement of Goods and Services Check | [agencydesk-skills-funeral-home](https://github.com/LandrewConsulting/agencydesk-skills-funeral-home) | [skills.sh listing](https://skills.sh/LandrewConsulting/agencydesk-skills-funeral-home) |
+| Restoration Contractors Back Office | Daily Drying Log Check | [agencydesk-skills-restoration](https://github.com/LandrewConsulting/agencydesk-skills-restoration) | [skills.sh listing](https://skills.sh/LandrewConsulting/agencydesk-skills-restoration) |
+| Auto Dealer Back Office | Deal Jacket Completeness Checker | [agencydesk-skills-auto-dealer](https://github.com/LandrewConsulting/agencydesk-skills-auto-dealer) | [skills.sh listing](https://skills.sh/LandrewConsulting/agencydesk-skills-auto-dealer) |
 | All AgencyDesk packs | Full skill store | [landmconsultinginc.com/ai-skills](https://landmconsultinginc.com/ai-skills/) | [AgencyDesk Skills Store](https://landmconsultinginc.com/ai-skills/) |
 
 Published by L&M Consulting.
